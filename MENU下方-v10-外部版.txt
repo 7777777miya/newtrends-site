@@ -1,0 +1,232 @@
+<!-- ===== 新風尚 MENU下方 v7 START ===== --><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap"><style>.ntc,#ntHero,#ntProjModal{visibility:hidden}</style>
+
+<div class="project-container">
+  <span class="nt-small">PROJECTS</span>
+  <a href="https://www.facebook.com/share/1AacwTNf7j/" target="_blank" rel="noopener" class="project-link-item">楊梅｜安心學</a><span class="project-sep"></span>
+  <a href="https://www.facebook.com/share/1DB8qaKiru/" target="_blank" rel="noopener" class="project-link-item">蘆洲｜河悅花園</a><span class="project-sep"></span>
+  <a href="https://www.facebook.com/share/1CtE1BzpxT/" target="_blank" rel="noopener" class="project-link-item">台北｜士林一品</a></div>
+
+<!-- 刊頭輪播：自動搬到原刊頭位置，第 1 張自動沿用後台上傳的刊頭圖 --><div id="ntHero" class="carousel slide carousel-fade" aria-label="新風尚開發 主視覺">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#ntHero" data-bs-slide-to="0" class="active" aria-current="true" aria-label="第 1 張：新風尚"></button>
+    <button type="button" data-bs-target="#ntHero" data-bs-slide-to="1" aria-label="第 2 張：品牌理念"></button>
+    <button type="button" data-bs-target="#ntHero" data-bs-slide-to="2" aria-label="第 3 張：河悅花園"></button>
+    <button type="button" data-bs-target="#ntHero" data-bs-slide-to="3" aria-label="第 4 張：士林一品｜士林藝品"></button>
+    <button type="button" data-bs-target="#ntHero" data-bs-slide-to="4" aria-label="第 5 張：安心學"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img class="nt-kb" id="ntHeroBanner" src="https://www.newtrends.com.tw/images/banner.png" alt="新風尚：以創新整合的視野，傳遞超越時代的住宅空間">
+      <h1 class="nt-sr">新風尚開發｜以創新整合的視野，傳遞超越時代的居住價值</h1>
+    </div>
+    <div class="carousel-item">
+      <div class="nt-split nt-brand" style="--tint:#4E8898">
+        <div class="nt-copy">
+          <span class="nt-en nt-rise"><span class="nt-nw">NEW TRENDS DEVELOPMENT</span><i class="nt-sep"> ・ </i><span class="nt-nw">SINCE 2012</span></span>
+          <h2 class="nt-rise d2">賦予城市新風貌<br>成就生活的理想風尚</h2>
+          <p class="nt-rise d3 nt-sub"><span class="nt-nw">深耕雙北，始於 2012</span><br><span class="nt-nw">都市更新整合 ・</span> <span class="nt-nw">建築行銷代銷 ・</span> <span class="nt-nw">客製化空間規劃</span></p>
+          <div class="nt-rise d4" style="display:flex;flex-wrap:wrap;gap:12px"><a href="#contact" class="nt-btn nt-btn-light">預約專案合作諮詢</a><a href="#ntServices" class="nt-btn nt-btn-ghost">探索服務範疇</a></div>
+        </div>
+        <div class="nt-media nt-logo-big"><img src="https://i.ibb.co/QjdQBVck/LOGO.png" alt="新風尚開發 LOGO"></div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="nt-split" style="--tint:#2F6E5A">
+        <span class="nt-blur" style="background-image:url(https://i.ibb.co/YxXxqtn/543104200-25022287687368331-4707169006541151948-n.jpg)"></span>
+        <div class="nt-copy">
+          <span class="nt-en nt-rise">LUZHOU ・ RIVER GARDEN</span>
+          <h2 class="nt-rise d2">河悅花園<br>水岸綠意・全新落成</h2>
+          <p class="nt-rise d3">2 房 23 坪・3 房 38 坪｜一層三戶雙電梯</p>
+          <div class="nt-rise d4" style="display:flex;flex-wrap:wrap;gap:12px"><a href="#" onclick="ntProj('river');return false;" class="nt-btn nt-btn-light">建案資訊</a><a href="https://river.cj-ad.tw/" target="_blank" rel="noopener" class="nt-btn nt-btn-ghost">建案官網</a></div>
+        </div>
+        <div class="nt-media"><img src="https://i.ibb.co/YxXxqtn/543104200-25022287687368331-4707169006541151948-n.jpg" alt="河悅花園"></div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="nt-split" style="--tint:#8A4A2F">
+        <span class="nt-blur" style="background-image:url(https://i.ibb.co/3mdNSF47/490810125-29902431799343958-6582510684721167126-n.jpg)"></span>
+        <div class="nt-copy">
+          <span class="nt-en nt-rise">TAIPEI ・ SHILIN</span>
+          <h2 class="nt-rise d2">士林一品<br><span class="nt-nw">士林藝品</span> <span class="nt-nw">STORE STREET</span></h2>
+          <p class="nt-rise d3">同一基地的景觀住宅與古蹟紅磚文創店面</p>
+          <div class="nt-rise d4" style="display:flex;flex-wrap:wrap;gap:12px"><a href="#" onclick="ntProj('shilin');return false;" class="nt-btn nt-btn-light">建案資訊</a></div>
+        </div>
+        <div class="nt-media"><img src="https://i.ibb.co/3mdNSF47/490810125-29902431799343958-6582510684721167126-n.jpg" alt="士林藝品"></div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="nt-split" style="--tint:#3D5E86">
+        <span class="nt-blur" style="background-image:url(https://i.ibb.co/Jj6b8gQt/003-3.jpg)"></span>
+        <div class="nt-copy">
+          <span class="nt-en nt-rise">YANGMEI ・ PEACE AND ART</span>
+          <h2 class="nt-rise d2">安心學<br>文教學區・安心成家</h2>
+          <p class="nt-rise d3">19～29 坪，2 房／3 房精巧規劃</p>
+          <div class="nt-rise d4" style="display:flex;flex-wrap:wrap;gap:12px"><a href="#" onclick="ntProj('anxin');return false;" class="nt-btn nt-btn-light">建案資訊</a></div>
+        </div>
+        <div class="nt-media"><img src="https://i.ibb.co/Jj6b8gQt/003-3.jpg" alt="安心學"></div>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#ntHero" data-bs-slide="prev" aria-label="上一張"><span class="nt-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 6l-6 6 6 6"/></svg></span></button>
+  <button class="carousel-control-next" type="button" data-bs-target="#ntHero" data-bs-slide="next" aria-label="下一張"><span class="nt-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 6l6 6-6 6"/></svg></span></button></div>
+
+<div class="ntc">
+
+  <div class="nt-marquee"><div class="nt-track">
+    <span>SALES AGENCY</span><i></i><span>銷售代理</span><i></i><span>URBAN RENEWAL</span><i></i><span>都市更新</span><i></i><span>ARCHITECTURE PLANNING</span><i></i><span>建築規劃</span><i></i><span>CREATIVE MARKETING</span><i></i><span>創意行銷</span><i></i>
+    <span>SALES AGENCY</span><i></i><span>銷售代理</span><i></i><span>URBAN RENEWAL</span><i></i><span>都市更新</span><i></i><span>ARCHITECTURE PLANNING</span><i></i><span>建築規劃</span><i></i><span>CREATIVE MARKETING</span><i></i><span>創意行銷</span><i></i>
+  </div></div>
+
+  <!-- 關於新風尚＋數字＋時間軸 -->
+  <section class="nt-sec nt-flow" id="ntAbout"><div class="nt-wrap">
+    <img class="nt-mark" src="https://i.ibb.co/QjdQBVck/LOGO.png" alt="" aria-hidden="true">
+    <div class="nt-about nt-reveal">
+      <div>
+        <span class="nt-en">ABOUT NEW TRENDS</span>
+        <h2 class="nt-h2">十四年淬鍊<br><span class="nt-nw">以建築人的初心</span><span class="nt-nw">走入城市肌理</span></h2>
+      </div>
+      <p class="nt-lead">創立於 2012 年，新風尚開發扎根於台北大安區，始終秉持「誠信為本、品質為先」的經營理念。不同於傳統單一業務的房地產公司，我們橫跨「前端土地都更整合」與「後端建案行銷代銷」，在建築規劃初期便導入市場思維，為業主打造兼具設計質感與市場競爭力的指標作品。</p>
+    </div>
+    <div class="nt-stats nt-reveal">
+      <div><b data-count="14">0</b><span>年深耕經驗</span></div>
+      <div><b data-count="2012">0</b><span>創立於大安區</span></div>
+      <div><b data-count="8">0</b><span>件建案實績</span></div>
+      <div><b data-count="2">0</b><span>大核心服務</span></div>
+    </div>
+    <div class="nt-hl3">
+      <div class="nt-reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 10l7-7 7 7M5 21h14"/></svg><h3>穩健深耕 2012 至今</h3><p>立足大台北核心生活圈，累積深厚的在地人脈與實務經驗。</p></div>
+      <div class="nt-reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8M8 12l3 3 5-6"/></svg><h3>全週期一條龍整合</h3><p>從土地評估、建築定位到完銷交屋，提供無縫接軌的專業服務。</p></div>
+      <div class="nt-reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M6 21V8l6-4 6 4v13M10 21v-5h4v5M9 11h.01M15 11h.01"/></svg><h3>客製化建築規劃</h3><p>跳脫制式框架，依基地特性量身打造最貼近居住者需求的空間提案。</p></div>
+    </div>
+    <div class="nt-tl nt-reveal" aria-label="新風尚開發大事記">
+      <div class="nt-tl-line"><i></i></div>
+      <div class="nt-tl-item"><span class="nt-tl-dot nt-tl-logo"><img src="https://i.ibb.co/QjdQBVck/LOGO.png" alt=""></span><b>2012.05</b><h4>新風尚開發成立</h4><p>立足台北大安，開啟全建築產業鏈整合之路。</p></div>
+      <div class="nt-tl-item" data-p="changan"><span class="nt-tl-dot"></span><b>2013</b><h4>長安一品</h4><p>經典完銷｜中山金融商務核心，均質大坪數名邸。</p></div>
+      <div class="nt-tl-item" data-p="uehara"><span class="nt-tl-dot"></span><b>2015</b><h4>上原麗緻</h4><p>經典完銷｜平鎮南勢靜巷，低公設比單純 12 席。</p></div>
+      <div class="nt-tl-item" data-p="hua"><span class="nt-tl-dot"></span><b>2016</b><h4>華參道</h4><p>經典完銷｜齊東街人文靜巷，名建築師操刀寓所。</p></div>
+      <div class="nt-tl-item" data-p="jimei"><span class="nt-tl-dot"></span><b>2021</b><h4>吉美樂河</h4><p>經典完銷｜大稻埕水岸首排，吉美精工地標住宅。</p></div>
+      <div class="nt-tl-item" data-p="shilin"><span class="nt-tl-dot"></span><b>2024</b><h4>士林一品｜士林藝品</h4><p>都更指標｜近千坪基地整合，古蹟共生建築。</p></div>
+      <div class="nt-tl-item" data-p="tiancheng"><span class="nt-tl-dot"></span><b>2025</b><h4>天成河悅</h4><p>經典完銷｜景美捷運生活圈，挑高 3 米 6 華廈。</p></div>
+      <div class="nt-tl-item" data-p="anxin"><span class="nt-tl-dot"></span><b>2025–2026</b><h4>安心學</h4><p>熱銷預售｜楊梅文教學區，2～3 房首購首選。</p></div>
+      <div class="nt-tl-item" data-p="river"><span class="nt-tl-dot"></span><b>2026</b><h4>河悅花園</h4><p>全新落成｜蘆洲水岸旁，全方位健康住宅。</p></div>
+      <div class="nt-tl-item nt-tl-now"><span class="nt-tl-dot"></span><b>NEXT</b><h4>賦予城市新風貌</h4><p>持續以都更整合與建築行銷，成就生活的理想風尚。</p></div>
+    </div>
+  </div></section>
+
+  <!-- 核心服務：雙軌並進 -->
+  <section class="nt-sec nt-soft" id="ntServices"><div class="nt-wrap">
+    <div class="nt-head-c nt-reveal">
+      <span class="nt-en">CORE SERVICES</span><h2 class="nt-h2"><span class="nt-nw">雙軌並進，</span><span class="nt-nw">為土地與建築</span><span class="nt-nw">創造最大價值</span></h2>
+    </div>
+    <div class="nt-track2">
+      <article class="nt-svc2 nt-reveal">
+        <div class="nt-svc2-img nt-rv"><img src="https://www.newtrends.com.tw/images/product_l_1704939.jpg" alt="都市更新與危老重建整合"><span>01</span></div>
+        <div class="nt-svc2-card">
+          <span class="nt-small nt-lbl"><span class="nt-nw">FOR LANDOWNERS</span><i class="nt-sep"> ・ </i><span class="nt-nw">給地主與社區住戶</span></span>
+          <h3><span class="nt-nw">都市更新與</span><span class="nt-nw">危老重建整合</span></h3>
+          <p class="nt-svc2-sub"><span class="nt-nw">傾聽每一戶的聲音，</span><span class="nt-nw">讓老屋蛻變成安心的家</span></p>
+          <p>都市更新不僅是硬體的重建，更是人與人之間信任的凝聚。我們以公開、透明的溝通機制，陪伴地主走過繁複的法規與協商歷程。</p>
+          <ul>
+            <li><b>透明公正的資訊揭露</b>定期舉辦說明會與一對一諮詢，清楚掌握權益與分配原則。</li>
+            <li><b>跨領域專業團隊把關</b>媒合建築師、估價師與法務顧問，確保建築安全與財務規劃無虞。</li>
+            <li><b>量身打造專屬建築</b>結合現代安全工法與實用格局，保值且適合全齡世代居住。</li>
+          </ul>
+        </div>
+      </article>
+      <article class="nt-svc2 nt-svc2-rev nt-reveal">
+        <div class="nt-svc2-img nt-rv"><img src="https://i.ibb.co/rRL27PXL/3-D-250618-18.jpg" alt="建築行銷與全案代銷企劃"><span>02</span></div>
+        <div class="nt-svc2-card">
+          <span class="nt-small nt-lbl"><span class="nt-nw">FOR DEVELOPERS</span><i class="nt-sep"> ・ </i><span class="nt-nw">給建設公司與開發業主</span></span>
+          <h3><span class="nt-nw">建築行銷與</span><span class="nt-nw">全案代銷企劃</span></h3>
+          <p class="nt-svc2-sub"><span class="nt-nw">精準洞察市場脈動，</span><span class="nt-nw">為好建築找到對的主人</span></p>
+          <p>好產品需要更精準的語言與市場對話。我們在建案規劃前期即介入輔導，從產品定位、平面格局建議到品牌視覺包裝，為業主制定最具勝算的銷售策略。</p>
+          <ul>
+            <li><b>前期產品定位與市場調研</b>分析區域客群與競品，打造符合市場剛需的坪數與總價帶。</li>
+            <li><b>高質感品牌視覺包裝</b>以精準視覺設計與數位行銷，放大建案獨有特色。</li>
+            <li><b>高效率案場銷售執行</b>以溫度與專業服務每位貴賓，創造業主、買方與社區三贏。</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div></section>
+
+  <!-- 建案作品 -->
+  <section class="nt-sec nt-white"><div class="nt-wrap">
+    <div class="nt-head nt-reveal">
+      <div><span class="nt-en">PROJECTS</span><h2 class="nt-h2">建案作品</h2></div>
+      <p class="nt-lead"><span class="nt-nw">每一座建築，</span><span class="nt-nw">都是對都市再生</span><span class="nt-nw">與居住品質的承諾。</span></p>
+    </div>
+    <div class="nt-feature nt-reveal">
+      <div class="nt-collage">
+        <span class="nt-zoom" onclick="ntProj('river')"><img src="https://i.ibb.co/Dfz7sWBs/116.png" alt="河悅花園 全新落成"></span>
+        <span class="nt-zoom" onclick="ntProj('river')"><img src="https://i.ibb.co/qLNy6Byz/117.png" alt="河悅花園 一層三戶雙電梯"></span>
+        <span class="nt-zoom" onclick="ntProj('river')"><img src="https://i.ibb.co/RTw9WfsZ/118.png" alt="河悅花園 38坪3房實品屋"></span>
+      </div>
+      <div class="nt-feature-copy">
+        <span class="nt-badge"><i></i>熱銷中 ・ 蘆洲</span>
+        <h3 class="nt-h3" style="font-size:32px!important">河悅花園</h3>
+        <p class="nt-lead">真正屬於你的安靜與水岸綠意，在這裡。陽光水岸健康宅全新落成，38 坪邊間三房實品屋開放參觀。</p>
+        <div class="nt-facts"><div><b>38 坪</b><span>邊間三房</span></div><div><b>水岸</b><span>河濱綠意</span></div><div><b>健康宅</b><span>全新落成</span></div></div>
+        <a href="https://river.cj-ad.tw/" target="_blank" rel="noopener" class="nt-btn nt-btn-solid" style="align-self:flex-start">前往建案官網 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="nt-rail-head nt-reveal"><div class="nt-rail-tabs" role="tablist"><button type="button" class="on" data-go="0">在售建案</button><button type="button" data-go="3">經典實績</button></div><div class="nt-rail-nav"><button type="button" data-dir="-1" aria-label="上一個"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" data-dir="1" aria-label="下一個"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+    <div class="nt-cards nt-rail" id="ntWorks">
+      <a class="nt-card" href="#" onclick="ntProj('river');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/NnL2Syvt/001.jpg" alt="河悅花園" loading="lazy"></span><span class="nt-stag nt-stag-live">全新落成</span><span class="nt-card-name"><b>河悅花園</b><em>新北・蘆洲 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('shilin');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/wZ7mdrXM/002.jpg" alt="士林一品｜士林藝品" loading="lazy"></span><span class="nt-stag nt-stag-live">都更整合指標</span><span class="nt-card-name"><b>士林一品｜士林藝品</b><em>台北・士林 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('anxin');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/fGCp6LNz/003.jpg" alt="安心學" loading="lazy"></span><span class="nt-stag nt-stag-live">熱銷預售中</span><span class="nt-card-name"><b>安心學</b><em>桃園・楊梅 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('tiancheng');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/hFty9xSF/LOGO.jpg" alt="天成河悅" loading="lazy"></span><span class="nt-stag nt-stag-sold">SOLD OUT ・ 2025</span><span class="nt-card-name"><b>天成河悅</b><em>台北・文山 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('jimei');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/zVSdBhHM/009.jpg" alt="吉美樂河" loading="lazy"></span><span class="nt-stag nt-stag-sold">SOLD OUT ・ 2021</span><span class="nt-card-name"><b>吉美樂河</b><em>台北・大同 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('hua');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/NQRGwgS/LOGO.jpg" alt="華參道" loading="lazy"></span><span class="nt-stag nt-stag-sold">SOLD OUT ・ 2016</span><span class="nt-card-name"><b>華參道</b><em>台北・中正 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('uehara');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/dN7Tqnh/LOGO.jpg" alt="上原麗緻" loading="lazy"></span><span class="nt-stag nt-stag-sold">SOLD OUT ・ 2015</span><span class="nt-card-name"><b>上原麗緻</b><em>桃園・平鎮 ・ 資訊 ＋</em></span></a>
+      <a class="nt-card" href="#" onclick="ntProj('changan');return false;"><span class="nt-zoom"><img src="https://i.ibb.co/N66Vsm03/LOGO.jpg" alt="長安吉美" loading="lazy"></span><span class="nt-stag nt-stag-sold">SOLD OUT ・ 2013</span><span class="nt-card-name"><b>長安吉美</b><em>台北・中山 ・ 資訊 ＋</em></span></a>
+    </div>
+    <div class="nt-rail-bar" data-for="ntWorks"><i></i></div>
+  </div></section>
+
+  <!-- 為什麼選擇我們 -->
+  <section class="nt-sec nt-teal"><div class="nt-wrap">
+    <div class="nt-head-c nt-reveal"><span class="nt-en">WHY CHOOSE US</span><h2 class="nt-h2"><span class="nt-nw">懂土地的溫度，</span><span class="nt-nw">更懂市場的高度</span></h2></div>
+    <div class="nt-why">
+      <div class="nt-reveal"><span>01</span><h3>都更與代銷的雙向視角</h3><p>懂第一線買家的需求，在都更規劃階段就能設計出最受市場歡迎的產品；懂土地整合的細節，銷售時更能傳遞建築的真實價值。</p></div>
+      <div class="nt-reveal"><span>02</span><h3>量身訂製的策略思維</h3><p>拒絕套用公式。針對不同基地規模與區域特性，為每一位合作夥伴擬定專屬的推進節奏與行銷藍圖。</p></div>
+      <div class="nt-reveal"><span>03</span><h3>嚴謹透明的作業流程</h3><p>從前期評估、合約擬定到進度回報，建立標準化且清晰的溝通機制，隨時掌握專案進度。</p></div>
+      <div class="nt-reveal"><span>04</span><h3>延續交屋後的社區營造</h3><p>服務不只停留在簽約那刻，更協助導入社區生活提案，讓建築價值隨時間持續增值。</p></div>
+    </div>
+  </div></section>
+
+  <!-- 風尚新創 -->
+  <section class="nt-sec nt-white"><div class="nt-wrap">
+    <div class="nt-head nt-reveal">
+      <div><span class="nt-en">INNOVATION STANDARDS</span><h2 class="nt-h2">風尚新創</h2></div>
+      <p class="nt-lead"><span class="nt-nw">以職人精神，</span><span class="nt-nw">定義居住的新標準。</span></p>
+    </div>
+    <div class="nt-cells nt-swipe nt-reveal" id="ntCells">
+      <div class="nt-cell"><span class="nt-small">SECURITY</span><h3 class="nt-h3">安全</h3><p>符合最新建築安全法規。強化結構系統、提高耐震係數與建材強度，打造安心建築。</p></div>
+      <div class="nt-cell"><span class="nt-small">EFFICIENCY</span><h3 class="nt-h3">效能</h3><p>專業規劃團隊把關。為社區與住戶爭取最佳坪數效益與空間使用坪效。</p></div>
+      <div class="nt-cell"><span class="nt-small">ENERGY SAVING</span><h3 class="nt-h3">節能</h3><p>實踐節能減碳理念。嚴選節能建材與設備，提高環保效能，接軌國際 ESG 趨勢。</p></div>
+      <div class="nt-cell"><span class="nt-small">TECHNOLOGY</span><h3 class="nt-h3">科技</h3><p>高品質 5G 傳輸與智慧設施。全面提升社區居家資訊需求及商務支援頻寬規劃。</p></div>
+      <div class="nt-cell"><span class="nt-small">HEALTH</span><h3 class="nt-h3">健康</h3><p>守護空氣與飲水健康。多重防疫環境搭配國際知名品牌設備，開創超前健康規劃。</p></div>
+      <div class="nt-cell"><span class="nt-small">DELICACY</span><h3 class="nt-h3">精緻</h3><p>飯店質感的設計品味。以精緻貼心的禮遇氛圍，為住戶客製尊榮專屬的名人新居。</p></div>
+      <div class="nt-cell"><span class="nt-small">ECOLOGY</span><h3 class="nt-h3">生態</h3><p>流水、花木與岩石巧妙組合。打造生物多樣化的環保城市花園，讓自然融入日常。</p></div>
+      <div class="nt-cell"><span class="nt-small">DESIGN</span><h3 class="nt-h3">設計</h3><p>外型、材質與燈光設計完美結合。將當代時尚融入建築語彙，樹立城市新地標與生活典範。</p></div>
+    </div>
+    <div class="nt-rail-bar nt-m-only" data-for="ntCells"><i></i></div>
+  </div></section>
+
+  <!-- 粉絲專頁橫條 -->
+  <section class="nt-band-sec"><div class="nt-wrap nt-band nt-reveal">
+    <div><span class="nt-en">OFFICIAL COMMUNITY</span><p class="nt-lead"><span class="nt-nw">掌握最新建案動態</span><span class="nt-nw">與賞屋活動資訊，</span><br class="nt-d"><span class="nt-nw">誠摯邀請您</span><span class="nt-nw">追蹤官方粉絲專頁。</span></p></div>
+    <a href="https://www.facebook.com/share/1bm4wo1Kq4/" target="_blank" rel="noopener" class="nt-btn nt-btn-light">前往新風尚開發粉絲專頁</a>
+  </div></section>
+
+</div>
+
+<!-- 建案資訊卡（點建案方格後放大顯示） --><div id="ntProjModal" class="nt-pm" onclick="if(event.target===this)ntProjClose()" role="dialog" aria-modal="true" aria-label="建案資訊">
+  <div class="nt-pm-box">
+    <button type="button" class="nt-pm-close" onclick="ntProjClose()" aria-label="關閉">×</button>
+    <div class="nt-pm-img"><img id="ntPmImg" src="" alt=""></div>
+    <div class="nt-pm-body" id="ntPmBody"></div>
+  </div></div>
+
+<script>(function(){var B="https://cdn.jsdelivr.net/gh/7777777miya/newtrends-site@main/",d=document,h=d.documentElement;function on(){h.classList.add("nt-css")}var l=d.createElement("link");l.rel="stylesheet";l.href=B+"nt.css";l.onload=on;l.onerror=on;d.head.appendChild(l);var s=d.createElement("script");s.src=B+"nt.js";d.body.appendChild(s);setTimeout(on,4000)})();</script><!-- ===== 新風尚 MENU下方 v10 END ===== -->
